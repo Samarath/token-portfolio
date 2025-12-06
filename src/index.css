@@ -1,0 +1,35 @@
+/* src/index.css */
+:root {
+  /* Colors derived from the screenshots */
+  --color-background: #121212;
+  --color-surface: #1e1e1e; /* Card and Modal background */
+  --color-surface-hover: #2c2c2c; /* Table row hover */
+
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+
+  /* Accent Colors */
+  --color-accent-green: #a9e851; /* For Add/Connect buttons and positive change */
+  --color-accent-red: #f44336; /* For negative change */
+
+  /* Spacing */
+  --spacing-unit: 8px;
+  --border-radius: 8px;
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Smooth interactions and optimized rendering [cite: 32] */
+  transition: background-color 0.2s, color 0.2s;
+}
+
+body {
+  background-color: #212124;
+
+  color: var(--color-text-primary);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
